@@ -51,7 +51,7 @@ Create `.env` file in golfbuddy project:
 DATABASE_URL=postgresql://postgres:YOUR_PASSWORD@db.xqdsmbyealtammgmpsqe.supabase.co:5432/postgres
 SUPABASE_URL=https://xqdsmbyealtammgmpsqe.supabase.co
 SUPABASE_ANON_KEY=sb_publishable_78q5LVudkA7u2hqsecLmAw_br2XlkUB
-SUPABASE_SERVICE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InhxZHNtYnllYWx0YW1tZ21wc3FlIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc4NDY4MjYzNiwiZXhwIjoyMTAwMjU4NjM2fQ.Gswv3rmDeDa6oDeoM-RVKlUDyB_gGMEKW2O8bS2Q1gw
+SUPABASE_SERVICE_KEY=YOUR_SECRET_KEY   # Supabase → Project Settings → API Keys → secret key. Never commit it.
 
 # Server
 PORT=5000
@@ -85,7 +85,7 @@ git push -u origin main
 - `DATABASE_URL` - PostgreSQL connection string
 - `SUPABASE_URL` - https://xqdsmbyealtammgmpsqe.supabase.co
 - `SUPABASE_ANON_KEY` - sb_publishable_78q5LVudkA7u2hqsecLmAw_br2XlkUB
-- `SUPABASE_SERVICE_KEY` - (the JWT you provided)
+- `SUPABASE_SERVICE_KEY` - your Supabase secret key (keep it only in Vercel, never in the repo)
 - `PORT` - 5000
 - `NODE_ENV` - production
 - `VITE_API_URL` - https://golfbuddy-prod.vercel.app/api
